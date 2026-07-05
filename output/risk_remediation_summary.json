@@ -1,0 +1,15 @@
+{
+  "report_name": "Lighthouse Technology Risk Correlation and Remediation Summary",
+  "task": "Domain 4 Task 2 - Automated GRC Control Validation Engine",
+  "generated_at_utc": "2026-07-05T09:42:00.338300+00:00",
+  "total_risk_records": 5,
+  "open_remediation_actions": 0,
+  "risk_priority_distribution": {
+    "CRITICAL": 0,
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 5
+  },
+  "highest_residual_risk_score": 2.0,
+  "governance_status": "CONTROL_POSTURE_STABLE"
+}

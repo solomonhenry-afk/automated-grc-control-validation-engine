@@ -1,0 +1,151 @@
+{
+  "inventory_name": "Lighthouse Technology Enterprise Control Evidence Inventory",
+  "inventory_version": "1.0",
+  "task": "Domain 4 Task 2 - Automated GRC Control Validation Engine",
+  "evidence_items": [
+    {
+      "evidence_id": "EV-IAM-001",
+      "control_id": "LT-IAM-001",
+      "title": "Domain Administrator Membership Validation",
+      "source_domain": "Domain 3",
+      "source_task": "Task 10 - IAM Identity Resilience Engineering",
+      "evidence_type": "screenshot",
+      "artifact_reference": "Task 10 screenshot showing Domain Admins membership and Administrator account",
+      "collection_method": "Manual Active Directory verification",
+      "status": "available",
+      "governance_value": "Demonstrates privileged group visibility and identity governance evidence."
+    },
+    {
+      "evidence_id": "EV-IAM-002",
+      "control_id": "LT-IAM-001",
+      "title": "Privileged Authentication Detection in Splunk",
+      "source_domain": "Domain 3",
+      "source_task": "Task 10 - IAM Identity Resilience Engineering",
+      "evidence_type": "Splunk search screenshot",
+      "artifact_reference": "Task 10 Splunk privileged authentication and account activity queries",
+      "collection_method": "SIEM investigation",
+      "status": "available",
+      "governance_value": "Demonstrates monitoring and attribution of privileged identity activity."
+    },
+    {
+      "evidence_id": "EV-NET-001",
+      "control_id": "LT-NET-001",
+      "title": "Enterprise VLAN and Network Segmentation Architecture",
+      "source_domain": "Domain 3",
+      "source_task": "Task 1 - Enterprise VLAN Design and Network Segmentation Architecture",
+      "evidence_type": "architecture diagram",
+      "artifact_reference": "Task 1 VLAN architecture and segmentation design documentation",
+      "collection_method": "Network architecture design review",
+      "status": "available",
+      "governance_value": "Demonstrates intended network segmentation and trust-boundary design."
+    },
+    {
+      "evidence_id": "EV-NET-002",
+      "control_id": "LT-NET-001",
+      "title": "Enterprise Network Segmentation Validation",
+      "source_domain": "Domain 3",
+      "source_task": "Task 2 - Enterprise Network Segmentation Engineering",
+      "evidence_type": "validation screenshot",
+      "artifact_reference": "Task 2 segmentation policy and connectivity validation evidence",
+      "collection_method": "Network control validation",
+      "status": "available",
+      "governance_value": "Demonstrates enforcement testing for segmented enterprise zones."
+    },
+    {
+      "evidence_id": "EV-NET-003",
+      "control_id": "LT-NET-001",
+      "title": "Enterprise Trust Boundary Validation",
+      "source_domain": "Domain 3",
+      "source_task": "Task 3 - Enterprise Trust Boundary Validation",
+      "evidence_type": "test evidence",
+      "artifact_reference": "Task 3 trust boundary validation results",
+      "collection_method": "Controlled network testing",
+      "status": "available",
+      "governance_value": "Demonstrates validation of permitted and restricted traffic paths."
+    },
+    {
+      "evidence_id": "EV-NET-004",
+      "control_id": "LT-NET-001",
+      "title": "East-West Traffic Analysis",
+      "source_domain": "Domain 3",
+      "source_task": "Task 6 - Enterprise East-West Traffic Analysis",
+      "evidence_type": "traffic analysis report",
+      "artifact_reference": "Task 6 east-west traffic analysis screenshots and findings",
+      "collection_method": "Traffic inspection and analysis",
+      "status": "available",
+      "governance_value": "Demonstrates visibility into lateral movement pathways and internal traffic exposure."
+    },
+    {
+      "evidence_id": "EV-DET-001",
+      "control_id": "LT-DET-001",
+      "title": "Suricata IDS/IPS Deployment Evidence",
+      "source_domain": "Domain 3",
+      "source_task": "Task 4 - Deploy IDS/IPS Suricata Network",
+      "evidence_type": "deployment screenshot",
+      "artifact_reference": "Task 4 Suricata deployment, alerting, and monitoring evidence",
+      "collection_method": "IDS/IPS configuration validation",
+      "status": "available",
+      "governance_value": "Demonstrates intrusion detection and prevention control deployment."
+    },
+    {
+      "evidence_id": "EV-DET-002",
+      "control_id": "LT-DET-001",
+      "title": "Suricata and Splunk Detection Automation Pipeline",
+      "source_domain": "Domain 3",
+      "source_task": "Task 9 - Enterprise Security Automation and Operational Metrics",
+      "evidence_type": "automation output",
+      "artifact_reference": "Task 9 Suricata-Splunk detection automation pipeline outputs",
+      "collection_method": "Automated detection engineering workflow",
+      "status": "available",
+      "governance_value": "Demonstrates repeatable detection processing and operational measurement."
+    },
+    {
+      "evidence_id": "EV-LOG-001",
+      "control_id": "LT-LOG-001",
+      "title": "Enterprise Risk Telemetry Engineering Outputs",
+      "source_domain": "Domain 4",
+      "source_task": "Task 1 - Enterprise Risk Telemetry Engineering",
+      "evidence_type": "pipeline output",
+      "artifact_reference": "Normalized risk events, schema validation, enrichment, evidence manifest, data-quality report, and operational metrics",
+      "collection_method": "Automated telemetry-to-governance pipeline",
+      "status": "available",
+      "governance_value": "Demonstrates normalized, validated, integrity-protected governance telemetry."
+    },
+    {
+      "evidence_id": "EV-LOG-002",
+      "control_id": "LT-LOG-001",
+      "title": "Splunk Security Event Investigation Evidence",
+      "source_domain": "Domain 3",
+      "source_task": "Task 10 - IAM Identity Resilience Engineering",
+      "evidence_type": "Splunk search screenshot",
+      "artifact_reference": "Authentication, privileged activity, and investigation query screenshots",
+      "collection_method": "SIEM investigation",
+      "status": "available",
+      "governance_value": "Demonstrates centralized security event visibility and investigation capability."
+    },
+    {
+      "evidence_id": "EV-REM-001",
+      "control_id": "LT-REM-001",
+      "title": "Enterprise Remediation Matrix",
+      "source_domain": "Domain 3",
+      "source_task": "Task 8 - Enterprise Remediation Engineering",
+      "evidence_type": "remediation matrix",
+      "artifact_reference": "Enterprise remediation matrix and architecture diagrams",
+      "collection_method": "Remediation planning and validation",
+      "status": "available",
+      "governance_value": "Demonstrates ownership, remediation tracking, and risk treatment planning."
+    },
+    {
+      "evidence_id": "EV-REM-002",
+      "control_id": "LT-REM-001",
+      "title": "Enterprise Firewall Policy Engineering",
+      "source_domain": "Domain 3",
+      "source_task": "Task 5 - Enterprise Firewall Policy Engineering",
+      "evidence_type": "policy evidence",
+      "artifact_reference": "Firewall policy engineering artifacts and validation outputs",
+      "collection_method": "Firewall policy review",
+      "status": "available",
+      "governance_value": "Demonstrates security control remediation through policy design and enforcement."
+    }
+  ]
+}

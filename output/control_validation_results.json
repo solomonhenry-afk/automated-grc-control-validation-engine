@@ -1,0 +1,185 @@
+[
+  {
+    "validation_id": "VAL-LT-IAM-001",
+    "validation_timestamp_utc": "2026-07-05T09:41:42.802763+00:00",
+    "control_id": "LT-IAM-001",
+    "control_name": "Privileged Account Monitoring",
+    "control_domain": "Identity and Access Management",
+    "control_owner": "Identity Security",
+    "validation_type": "evidence_based",
+    "risk_if_failed": "High",
+    "mapped_evidence_count": 2,
+    "available_evidence_count": 2,
+    "validation_status": "PASS",
+    "finding": "Required control evidence is available and traceable.",
+    "recommended_action": "Maintain evidence and schedule periodic revalidation.",
+    "evidence_ids": [
+      "EV-IAM-001",
+      "EV-IAM-002"
+    ],
+    "framework_mappings": {
+      "NIST_CSF": [
+        "PR.AA",
+        "DE.CM"
+      ],
+      "ISO_27001": [
+        "A.5.15",
+        "A.8.2"
+      ],
+      "CIS_Controls": [
+        "5",
+        "6"
+      ],
+      "SOC_2": [
+        "CC6.1",
+        "CC6.2"
+      ]
+    }
+  },
+  {
+    "validation_id": "VAL-LT-NET-001",
+    "validation_timestamp_utc": "2026-07-05T09:41:42.802801+00:00",
+    "control_id": "LT-NET-001",
+    "control_name": "Network Segmentation Enforcement",
+    "control_domain": "Network Security",
+    "control_owner": "Network Security",
+    "validation_type": "evidence_based",
+    "risk_if_failed": "High",
+    "mapped_evidence_count": 4,
+    "available_evidence_count": 4,
+    "validation_status": "PASS",
+    "finding": "Required control evidence is available and traceable.",
+    "recommended_action": "Maintain evidence and schedule periodic revalidation.",
+    "evidence_ids": [
+      "EV-NET-001",
+      "EV-NET-002",
+      "EV-NET-003",
+      "EV-NET-004"
+    ],
+    "framework_mappings": {
+      "NIST_CSF": [
+        "PR.PT",
+        "DE.CM"
+      ],
+      "ISO_27001": [
+        "A.8.20",
+        "A.8.22"
+      ],
+      "CIS_Controls": [
+        "12",
+        "13"
+      ],
+      "SOC_2": [
+        "CC6.6",
+        "CC7.2"
+      ]
+    }
+  },
+  {
+    "validation_id": "VAL-LT-DET-001",
+    "validation_timestamp_utc": "2026-07-05T09:41:42.802813+00:00",
+    "control_id": "LT-DET-001",
+    "control_name": "IDS/IPS Detection Coverage",
+    "control_domain": "Detection Engineering",
+    "control_owner": "Detection Engineering",
+    "validation_type": "evidence_based",
+    "risk_if_failed": "High",
+    "mapped_evidence_count": 2,
+    "available_evidence_count": 2,
+    "validation_status": "PASS",
+    "finding": "Required control evidence is available and traceable.",
+    "recommended_action": "Maintain evidence and schedule periodic revalidation.",
+    "evidence_ids": [
+      "EV-DET-001",
+      "EV-DET-002"
+    ],
+    "framework_mappings": {
+      "NIST_CSF": [
+        "DE.CM",
+        "DE.AE"
+      ],
+      "ISO_27001": [
+        "A.8.15",
+        "A.8.16"
+      ],
+      "CIS_Controls": [
+        "8",
+        "13"
+      ],
+      "SOC_2": [
+        "CC7.2",
+        "CC7.3"
+      ]
+    }
+  },
+  {
+    "validation_id": "VAL-LT-LOG-001",
+    "validation_timestamp_utc": "2026-07-05T09:41:42.802823+00:00",
+    "control_id": "LT-LOG-001",
+    "control_name": "Security Logging and Telemetry Coverage",
+    "control_domain": "Security Operations",
+    "control_owner": "Security Operations",
+    "validation_type": "automated",
+    "risk_if_failed": "Critical",
+    "mapped_evidence_count": 2,
+    "available_evidence_count": 2,
+    "validation_status": "PASS",
+    "finding": "Required control evidence is available and traceable.",
+    "recommended_action": "Maintain evidence and schedule periodic revalidation.",
+    "evidence_ids": [
+      "EV-LOG-001",
+      "EV-LOG-002"
+    ],
+    "framework_mappings": {
+      "NIST_CSF": [
+        "DE.CM",
+        "PR.PS"
+      ],
+      "ISO_27001": [
+        "A.8.15"
+      ],
+      "CIS_Controls": [
+        "8"
+      ],
+      "SOC_2": [
+        "CC7.2"
+      ]
+    }
+  },
+  {
+    "validation_id": "VAL-LT-REM-001",
+    "validation_timestamp_utc": "2026-07-05T09:41:42.802828+00:00",
+    "control_id": "LT-REM-001",
+    "control_name": "Remediation Effectiveness Validation",
+    "control_domain": "Remediation Engineering",
+    "control_owner": "Security Engineering",
+    "validation_type": "evidence_based",
+    "risk_if_failed": "Medium",
+    "mapped_evidence_count": 2,
+    "available_evidence_count": 2,
+    "validation_status": "PASS",
+    "finding": "Required control evidence is available and traceable.",
+    "recommended_action": "Maintain evidence and schedule periodic revalidation.",
+    "evidence_ids": [
+      "EV-REM-001",
+      "EV-REM-002"
+    ],
+    "framework_mappings": {
+      "NIST_CSF": [
+        "RS.MI",
+        "ID.RA"
+      ],
+      "ISO_27001": [
+        "A.5.27",
+        "A.8.8"
+      ],
+      "CIS_Controls": [
+        "7",
+        "17"
+      ],
+      "SOC_2": [
+        "CC7.4"
+      ]
+    }
+  }
+]

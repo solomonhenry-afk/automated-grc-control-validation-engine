@@ -1,0 +1,6 @@
+drift_id,detected_at_utc,control_id,control_name,risk_if_failed,baseline_status,current_status,baseline_available_evidence_count,current_available_evidence_count,drift_type,requires_attention,recommended_action
+DRIFT-LT-DET-001,2026-07-05T09:41:51.723067+00:00,LT-DET-001,IDS/IPS Detection Coverage,High,PASS,PASS,2,2,NO_CHANGE,False,Maintain periodic validation and evidence refresh.
+DRIFT-LT-IAM-001,2026-07-05T09:41:51.723104+00:00,LT-IAM-001,Privileged Account Monitoring,High,PASS,PASS,2,2,NO_CHANGE,False,Maintain periodic validation and evidence refresh.
+DRIFT-LT-LOG-001,2026-07-05T09:41:51.723109+00:00,LT-LOG-001,Security Logging and Telemetry Coverage,Critical,PASS,PASS,2,2,NO_CHANGE,False,Maintain periodic validation and evidence refresh.
+DRIFT-LT-NET-001,2026-07-05T09:41:51.723116+00:00,LT-NET-001,Network Segmentation Enforcement,High,PASS,PASS,4,4,NO_CHANGE,False,Maintain periodic validation and evidence refresh.
+DRIFT-LT-REM-001,2026-07-05T09:41:51.723119+00:00,LT-REM-001,Remediation Effectiveness Validation,Medium,PASS,PASS,2,2,NO_CHANGE,False,Maintain periodic validation and evidence refresh.

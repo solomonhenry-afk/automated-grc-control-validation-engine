@@ -1,0 +1,10 @@
+{
+  "report_name": "Lighthouse Technology Evidence Integrity Summary",
+  "task": "Domain 4 Task 2 - Automated GRC Control Validation Engine",
+  "generated_at_utc": "2026-07-05T09:42:08.851889+00:00",
+  "total_records_checked": 23,
+  "traceable_or_verified_records": 23,
+  "missing_or_unavailable_records": 0,
+  "evidence_integrity_percentage": 100.0,
+  "overall_integrity_status": "VERIFIED"
+}

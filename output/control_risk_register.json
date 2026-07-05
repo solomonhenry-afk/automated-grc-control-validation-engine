@@ -1,0 +1,109 @@
+[
+  {
+    "risk_id": "RISK-LT-IAM-001",
+    "generated_at_utc": "2026-07-05T09:42:00.338227+00:00",
+    "control_id": "LT-IAM-001",
+    "control_name": "Privileged Account Monitoring",
+    "control_owner": "Identity Security",
+    "control_status": "PASS",
+    "drift_type": "NO_CHANGE",
+    "risk_if_failed": "High",
+    "impact_score": 8,
+    "likelihood_score": 1,
+    "inherent_risk_score": 8,
+    "control_effectiveness": 0.8,
+    "residual_risk_score": 1.6,
+    "residual_risk_priority": "LOW",
+    "evidence_ids": [
+      "EV-IAM-001",
+      "EV-IAM-002"
+    ],
+    "risk_statement": "If Privileged Account Monitoring is ineffective or lacks sufficient evidence, Lighthouse Technology may experience increased exposure to high."
+  },
+  {
+    "risk_id": "RISK-LT-NET-001",
+    "generated_at_utc": "2026-07-05T09:42:00.338264+00:00",
+    "control_id": "LT-NET-001",
+    "control_name": "Network Segmentation Enforcement",
+    "control_owner": "Network Security",
+    "control_status": "PASS",
+    "drift_type": "NO_CHANGE",
+    "risk_if_failed": "High",
+    "impact_score": 8,
+    "likelihood_score": 1,
+    "inherent_risk_score": 8,
+    "control_effectiveness": 0.8,
+    "residual_risk_score": 1.6,
+    "residual_risk_priority": "LOW",
+    "evidence_ids": [
+      "EV-NET-001",
+      "EV-NET-002",
+      "EV-NET-003",
+      "EV-NET-004"
+    ],
+    "risk_statement": "If Network Segmentation Enforcement is ineffective or lacks sufficient evidence, Lighthouse Technology may experience increased exposure to high."
+  },
+  {
+    "risk_id": "RISK-LT-DET-001",
+    "generated_at_utc": "2026-07-05T09:42:00.338273+00:00",
+    "control_id": "LT-DET-001",
+    "control_name": "IDS/IPS Detection Coverage",
+    "control_owner": "Detection Engineering",
+    "control_status": "PASS",
+    "drift_type": "NO_CHANGE",
+    "risk_if_failed": "High",
+    "impact_score": 8,
+    "likelihood_score": 1,
+    "inherent_risk_score": 8,
+    "control_effectiveness": 0.8,
+    "residual_risk_score": 1.6,
+    "residual_risk_priority": "LOW",
+    "evidence_ids": [
+      "EV-DET-001",
+      "EV-DET-002"
+    ],
+    "risk_statement": "If IDS/IPS Detection Coverage is ineffective or lacks sufficient evidence, Lighthouse Technology may experience increased exposure to high."
+  },
+  {
+    "risk_id": "RISK-LT-LOG-001",
+    "generated_at_utc": "2026-07-05T09:42:00.338279+00:00",
+    "control_id": "LT-LOG-001",
+    "control_name": "Security Logging and Telemetry Coverage",
+    "control_owner": "Security Operations",
+    "control_status": "PASS",
+    "drift_type": "NO_CHANGE",
+    "risk_if_failed": "Critical",
+    "impact_score": 10,
+    "likelihood_score": 1,
+    "inherent_risk_score": 10,
+    "control_effectiveness": 0.8,
+    "residual_risk_score": 2.0,
+    "residual_risk_priority": "LOW",
+    "evidence_ids": [
+      "EV-LOG-001",
+      "EV-LOG-002"
+    ],
+    "risk_statement": "If Security Logging and Telemetry Coverage is ineffective or lacks sufficient evidence, Lighthouse Technology may experience increased exposure to critical."
+  },
+  {
+    "risk_id": "RISK-LT-REM-001",
+    "generated_at_utc": "2026-07-05T09:42:00.338289+00:00",
+    "control_id": "LT-REM-001",
+    "control_name": "Remediation Effectiveness Validation",
+    "control_owner": "Security Engineering",
+    "control_status": "PASS",
+    "drift_type": "NO_CHANGE",
+    "risk_if_failed": "Medium",
+    "impact_score": 5,
+    "likelihood_score": 1,
+    "inherent_risk_score": 5,
+    "control_effectiveness": 0.8,
+    "residual_risk_score": 1.0,
+    "residual_risk_priority": "LOW",
+    "evidence_ids": [
+      "EV-REM-001",
+      "EV-REM-002"
+    ],
+    "risk_statement": "If Remediation Effectiveness Validation is ineffective or lacks sufficient evidence, Lighthouse Technology may experience increased exposure to medium."
+  }
+]

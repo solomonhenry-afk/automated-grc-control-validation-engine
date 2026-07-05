@@ -1,0 +1,117 @@
+{
+  "catalog_name": "Lighthouse Technology Enterprise Control Catalog",
+  "catalog_version": "1.0",
+  "task": "Domain 4 Task 2 - Automated GRC Control Validation Engine",
+  "controls": [
+    {
+      "control_id": "LT-IAM-001",
+      "control_name": "Privileged Account Monitoring",
+      "domain": "Identity and Access Management",
+      "objective": "Detect and govern privileged account activity and privileged group exposure.",
+      "evidence_sources": [
+        "Active Directory security logs",
+        "Splunk authentication searches",
+        "Task 10 IAM Identity Resilience Engineering outputs"
+      ],
+      "validation_type": "evidence_based",
+      "validation_logic": "Pass when privileged activity evidence, account attribution, and monitoring evidence are present and traceable.",
+      "framework_mappings": {
+        "NIST_CSF": ["PR.AA", "DE.CM"],
+        "ISO_27001": ["A.5.15", "A.8.2"],
+        "CIS_Controls": ["5", "6"],
+        "SOC_2": ["CC6.1", "CC6.2"]
+      },
+      "owner": "Identity Security",
+      "risk_if_failed": "High"
+    },
+    {
+      "control_id": "LT-NET-001",
+      "control_name": "Network Segmentation Enforcement",
+      "domain": "Network Security",
+      "objective": "Validate that trust boundaries and segmentation controls restrict unauthorized lateral movement.",
+      "evidence_sources": [
+        "pfSense firewall rules",
+        "Task 2 network segmentation artifacts",
+        "Task 3 trust boundary validation artifacts",
+        "Task 6 east-west traffic analysis outputs"
+      ],
+      "validation_type": "evidence_based",
+      "validation_logic": "Pass when segmentation policy evidence, trust-boundary validation, and traffic-control evidence are present.",
+      "framework_mappings": {
+        "NIST_CSF": ["PR.PT", "DE.CM"],
+        "ISO_27001": ["A.8.20", "A.8.22"],
+        "CIS_Controls": ["12", "13"],
+        "SOC_2": ["CC6.6", "CC7.2"]
+      },
+      "owner": "Network Security",
+      "risk_if_failed": "High"
+    },
+    {
+      "control_id": "LT-DET-001",
+      "control_name": "IDS/IPS Detection Coverage",
+      "domain": "Detection Engineering",
+      "objective": "Validate that intrusion detection and prevention telemetry is available and mapped to monitored threats.",
+      "evidence_sources": [
+        "Suricata alerts",
+        "Splunk detection searches",
+        "Task 4 IDS/IPS deployment artifacts",
+        "Task 9 detection automation outputs"
+      ],
+      "validation_type": "evidence_based",
+      "validation_logic": "Pass when IDS/IPS alert evidence, SIEM visibility, and detection mapping evidence are present.",
+      "framework_mappings": {
+        "NIST_CSF": ["DE.CM", "DE.AE"],
+        "ISO_27001": ["A.8.15", "A.8.16"],
+        "CIS_Controls": ["8", "13"],
+        "SOC_2": ["CC7.2", "CC7.3"]
+      },
+      "owner": "Detection Engineering",
+      "risk_if_failed": "High"
+    },
+    {
+      "control_id": "LT-LOG-001",
+      "control_name": "Security Logging and Telemetry Coverage",
+      "domain": "Security Operations",
+      "objective": "Validate that critical security telemetry is collected, normalized, and retained as governance evidence.",
+      "evidence_sources": [
+        "Sysmon telemetry",
+        "Windows Event logs",
+        "Linux authentication logs",
+        "Splunk searches",
+        "Task 1 Enterprise Risk Telemetry Engineering outputs"
+      ],
+      "validation_type": "automated",
+      "validation_logic": "Pass when telemetry records, normalized events, evidence manifests, and data-quality validation results are present.",
+      "framework_mappings": {
+        "NIST_CSF": ["DE.CM", "PR.PS"],
+        "ISO_27001": ["A.8.15"],
+        "CIS_Controls": ["8"],
+        "SOC_2": ["CC7.2"]
+      },
+      "owner": "Security Operations",
+      "risk_if_failed": "Critical"
+    },
+    {
+      "control_id": "LT-REM-001",
+      "control_name": "Remediation Effectiveness Validation",
+      "domain": "Remediation Engineering",
+      "objective": "Validate that remediation actions are documented, measurable, and linked to risk reduction.",
+      "evidence_sources": [
+        "Task 8 remediation matrices",
+        "Firewall policy remediation evidence",
+        "IAM remediation outputs",
+        "Risk register and control status outputs"
+      ],
+      "validation_type": "evidence_based",
+      "validation_logic": "Pass when remediation evidence includes an owner, treatment status, validation evidence, and measurable outcome.",
+      "framework_mappings": {
+        "NIST_CSF": ["RS.MI", "ID.RA"],
+        "ISO_27001": ["A.5.27", "A.8.8"],
+        "CIS_Controls": ["7", "17"],
+        "SOC_2": ["CC7.4"]
+      },
+      "owner": "Security Engineering",
+      "risk_if_failed": "Medium"
+    }
+  ]
+}

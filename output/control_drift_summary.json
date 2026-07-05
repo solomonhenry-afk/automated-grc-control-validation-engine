@@ -1,0 +1,13 @@
+{
+  "report_name": "Lighthouse Technology Control Drift Detection Summary",
+  "task": "Domain 4 Task 2 - Automated GRC Control Validation Engine",
+  "generated_at_utc": "2026-07-05T09:41:51.723128+00:00",
+  "baseline_file": "output/baselines/control_validation_baseline.json",
+  "current_file": "output/control_validation_results.json",
+  "controls_compared": 5,
+  "degraded_controls": 0,
+  "improved_controls": 0,
+  "unchanged_controls": 5,
+  "controls_requiring_attention": 0,
+  "overall_drift_status": "STABLE"
+}

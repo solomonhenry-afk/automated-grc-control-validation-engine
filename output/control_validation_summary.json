@@ -1,0 +1,11 @@
+{
+  "report_name": "Lighthouse Technology Control Validation Summary",
+  "task": "Domain 4 Task 2 - Automated GRC Control Validation Engine",
+  "generated_at_utc": "2026-07-05T09:41:42.802860+00:00",
+  "total_controls": 5,
+  "pass_count": 5,
+  "partial_count": 0,
+  "fail_count": 0,
+  "control_assurance_percentage": 100.0,
+  "results_file": "output/control_validation_results.json"
+}

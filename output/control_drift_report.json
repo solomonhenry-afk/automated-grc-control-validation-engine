@@ -1,0 +1,72 @@
+[
+  {
+    "drift_id": "DRIFT-LT-DET-001",
+    "detected_at_utc": "2026-07-05T09:41:51.723067+00:00",
+    "control_id": "LT-DET-001",
+    "control_name": "IDS/IPS Detection Coverage",
+    "risk_if_failed": "High",
+    "baseline_status": "PASS",
+    "current_status": "PASS",
+    "baseline_available_evidence_count": 2,
+    "current_available_evidence_count": 2,
+    "drift_type": "NO_CHANGE",
+    "requires_attention": false,
+    "recommended_action": "Maintain periodic validation and evidence refresh."
+  },
+  {
+    "drift_id": "DRIFT-LT-IAM-001",
+    "detected_at_utc": "2026-07-05T09:41:51.723104+00:00",
+    "control_id": "LT-IAM-001",
+    "control_name": "Privileged Account Monitoring",
+    "risk_if_failed": "High",
+    "baseline_status": "PASS",
+    "current_status": "PASS",
+    "baseline_available_evidence_count": 2,
+    "current_available_evidence_count": 2,
+    "drift_type": "NO_CHANGE",
+    "requires_attention": false,
+    "recommended_action": "Maintain periodic validation and evidence refresh."
+  },
+  {
+    "drift_id": "DRIFT-LT-LOG-001",
+    "detected_at_utc": "2026-07-05T09:41:51.723109+00:00",
+    "control_id": "LT-LOG-001",
+    "control_name": "Security Logging and Telemetry Coverage",
+    "risk_if_failed": "Critical",
+    "baseline_status": "PASS",
+    "current_status": "PASS",
+    "baseline_available_evidence_count": 2,
+    "current_available_evidence_count": 2,
+    "drift_type": "NO_CHANGE",
+    "requires_attention": false,
+    "recommended_action": "Maintain periodic validation and evidence refresh."
+  },
+  {
+    "drift_id": "DRIFT-LT-NET-001",
+    "detected_at_utc": "2026-07-05T09:41:51.723116+00:00",
+    "control_id": "LT-NET-001",
+    "control_name": "Network Segmentation Enforcement",
+    "risk_if_failed": "High",
+    "baseline_status": "PASS",
+    "current_status": "PASS",
+    "baseline_available_evidence_count": 4,
+    "current_available_evidence_count": 4,
+    "drift_type": "NO_CHANGE",
+    "requires_attention": false,
+    "recommended_action": "Maintain periodic validation and evidence refresh."
+  },
+  {
+    "drift_id": "DRIFT-LT-REM-001",
+    "detected_at_utc": "2026-07-05T09:41:51.723119+00:00",
+    "control_id": "LT-REM-001",
+    "control_name": "Remediation Effectiveness Validation",
+    "risk_if_failed": "Medium",
+    "baseline_status": "PASS",
+    "current_status": "PASS",
+    "baseline_available_evidence_count": 2,
+    "current_available_evidence_count": 2,
+    "drift_type": "NO_CHANGE",
+    "requires_attention": false,
+    "recommended_action": "Maintain periodic validation and evidence refresh."
+  }
+]
